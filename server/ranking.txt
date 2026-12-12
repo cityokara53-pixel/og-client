@@ -1,7 +1,7 @@
 # Home featured order. Top 4 show on the home screen.
 legorcaft
 hypixel
-donutsmp
+donut
 banana
 cubecraft
 wynncraft
