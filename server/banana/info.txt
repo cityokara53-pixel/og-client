@@ -1,0 +1,2 @@
+ip:play.bananasmp.net
+name:Banana SMP
