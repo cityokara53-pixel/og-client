@@ -1,0 +1,2 @@
+ip:mc.hypixel.net
+name:Hypixel Network
