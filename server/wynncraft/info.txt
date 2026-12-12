@@ -1,0 +1,2 @@
+ip:play.wynncraft.com
+name:Wynncraft
